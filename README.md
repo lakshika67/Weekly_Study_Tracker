@@ -1,16 +1,16 @@
 # Weekly Study Time Tracker
 
-A menu-driven Python application that helps a student track, analyze, and visualize weekly study sessions using Object-Oriented Programming (`StudySession`), CSV persistence (`study_log.csv`), `NumPy`, `Pandas`, `Matplotlib`, and `Seaborn`.
+A menu-driven Python application that helps a student track, analyze, and visualize weekly study sessions using Object-Oriented Programming (`StudySession`), CSV persistence (`study_log.csv`), NumPy, Pandas, Matplotlib, and Seaborn.
 
 ## Program Plan
 - **Fields & Data Model:** Each session stores `day` (`1`–`7`, where `1` = Monday), `subject` (non-empty string), and `minutes` (positive integer), represented by a `StudySession` class and saved in `study_log.csv`.
 - **Console Menu:** A `while True` loop in `main.py` routes options `1`–`5` (`Add a study session`, `View saved sessions`, `Show study time summary`, `Display charts`, `Exit`) to dedicated functions.
-- **Analysis & Visualization:** Option `3` uses `NumPy` and `Pandas` to compute total time, average session length, longest session, and grouped totals by subject and day; Option `4` generates and saves charts in `charts/`.
+- **Analysis & Visualization:** Option `3` uses NumPy and Pandas to compute total time, average session length, longest session, and grouped totals by subject and day; Option `4` generates and saves charts in `charts/`.
 
 ## Setup & Run Instructions
-1. Clone the repository:
+1. Clone the repository and enter the project folder:
    ```bash
-   git clone [https://github.com/lakshika67/Weekly_Study_Tracker.git](https://github.com/lakshika67/Weekly_Study_Tracker.git)
+   git clone https://github.com/lakshika67/Weekly_Study_Tracker.git
    cd Weekly_Study_Tracker
    ```
 2. Install dependencies:
